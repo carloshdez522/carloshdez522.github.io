@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+# Carlos Hernández — Professional Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio site for **Carlos Hernández**, Full-Stack Developer & Bioinformatics Engineer (M.Sc. in Computer Science, PCIC-UNAM, in progress).
 
-Currently, two official plugins are available:
+**Live site:** https://carloshdez522.github.io/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The site is bilingual (EN / ES), dark-themed with a light-mode toggle, and built as a single-page React app.
 
-## React Compiler
+## About me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I build full web applications and data/AI solutions that turn manual work into working systems.
 
-## Expanding the Oxlint configuration
+- **Web:** React, TypeScript, PHP, MySQL, REST APIs, PayPal
+- **AI / ML:** Python, scikit-learn, CNNs, RNN/LSTM, LLM / OpenAI API
+- **Automation:** Python scripts, webhooks, WhatsApp & Google Sheets, API integrations
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Featured work
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- **Liriano & Son Shower Doors** — corporate site with technical SEO + private internal management PWA (PHP / MySQL). https://lirianosonglassprofessional.com/
+- **CES-CO** — corporate WordPress site with responsive design and on-page SEO. https://ces-co.org/
+- ML & bioinformatics projects (image classification, liver-cirrhosis staging, RNN on DNA sequences) and a Kotlin/Compose Android suite.
+
+## Tech stack
+
+React 19 · TypeScript · Vite · CSS (custom design system) · gh-pages
+
+## Run locally
+
+```bash
+npm install
+npm run dev      # dev server
+npm run build    # production build (tsc -b && vite build)
+npm run preview  # preview the production build
+npm run deploy   # publish dist/ to the gh-pages branch
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Contact
+
+- GitHub: https://github.com/carloshdez522
+- LinkedIn: https://www.linkedin.com/in/carlos-hernandez-5199812ba/
+- Kaggle: https://www.kaggle.com/carloshdez522
+- Email: carlos.hdez.522@gmail.com
