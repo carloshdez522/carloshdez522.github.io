@@ -22,7 +22,9 @@ const BASE = import.meta.env.BASE_URL
 
 const PROJECTS = [
   { key: 0, url: 'https://lirianosonglassprofessional.com/', img: `${BASE}projects/liriano.png`, tag: 'PHP · MySQL · PWA' },
-  { key: 1, url: 'https://ces-co.org/', img: `${BASE}projects/cesco.png`, tag: 'WordPress · SEO' },
+  { key: 1, url: 'https://dkygold.com/', img: `${BASE}projects/dky.jpg`, tag: 'JavaScript · Supabase' },
+  { key: 2, url: 'https://zofloridane.com/', img: `${BASE}projects/zofloridane.jpg`, tag: 'WordPress · WooCommerce' },
+  { key: 3, url: 'https://ces-co.org/', img: `${BASE}projects/cesco.png`, tag: 'WordPress · SEO' },
 ]
 
 const NAV_LINKS = [

@@ -44,6 +44,14 @@ const dict = {
           desc: 'Sitio corporativo con SEO técnico (schema.org, sitemap, Open Graph, WebP) y una aplicación interna privada (PWA) para seguimiento de trabajos, registros de clientes y reseñas, sobre una API PHP/MySQL con autenticación segura.',
         },
         {
+          name: 'DKY Jewelry',
+          desc: 'Tienda de joyería bilingüe (ES/EN) con catálogo dinámico, carrito e inventario, construida mobile-first. Incluye compra de oro y sección de segunda mano, más la tienda WooCommerce con financiamiento Acima. Colaboración con EliasWorks.',
+        },
+        {
+          name: 'ZoFloridane',
+          desc: 'Modernización mobile-first de una tienda WordPress/WooCommerce con entregas en Cuba: catálogo, carrito y seguimiento de pedidos, con disponibilidad por zona de entrega y pago orientado a Zelle. Colaboración con EliasWorks.',
+        },
+        {
           name: 'CES-CO',
           desc: 'Sitio corporativo en WordPress con diseño responsivo y SEO on-page: metadatos, encabezados, optimización de imágenes y una navegación clara.',
         },
@@ -112,6 +120,14 @@ const dict = {
         {
           name: 'Liriano & Son Shower Doors',
           desc: 'Corporate website with technical SEO (schema.org, sitemap, Open Graph, WebP) and a private internal PWA for job tracking, client records and reviews, on a PHP/MySQL API with secure authentication.',
+        },
+        {
+          name: 'DKY Jewelry',
+          desc: 'Bilingual jewelry store (ES/EN) with dynamic catalog, cart and inventory, built mobile-first. Includes gold buying and a second-hand section, plus the WooCommerce store with Acima financing. Built with EliasWorks.',
+        },
+        {
+          name: 'ZoFloridane',
+          desc: 'Mobile-first modernization of a WordPress/WooCommerce store delivering in Cuba: catalog, cart and order tracking, with availability by delivery area and Zelle-oriented payment. Built with EliasWorks.',
         },
         {
           name: 'CES-CO',
